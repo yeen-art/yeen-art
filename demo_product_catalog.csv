@@ -1,0 +1,5 @@
+SKU,Product Title,Category,Description,Price_PHP,Inventory,Status
+SKU-001,Everyday Canvas Tote,Bags,A lightweight everyday tote for a demo storefront.,499.0,25,Active
+SKU-002,Minimal Desk Organizer,Home Office,A compact organizer for stationery and desk accessories.,349.0,40,Active
+SKU-003,Travel Packing Pouch Set,Travel,A set of reusable pouches for organizing travel essentials.,599.0,18,Draft
+SKU-004,Reusable Water Bottle,Lifestyle,A reusable bottle for daily hydration.,279.0,32,Active
