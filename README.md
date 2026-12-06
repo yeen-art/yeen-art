@@ -1,59 +1,28 @@
-# 👋 Hi, I'm Yeen!
+# Hi, I'm Yeen! 👋
 
-### 💻 Virtual Assistant | Data Entry Specialist | Administrative Support
+### Virtual Assistant | Data Entry | Administrative Support
 
-Welcome to my GitHub portfolio!
+Welcome to my professional portfolio.
 
-I'm an aspiring Virtual Assistant from Davao City, Philippines, with experience in data entry, office work, and administrative support.
+I'm based in Davao City, Philippines, and I'm developing my skills in virtual assistance, data entry, administrative support, and digital business tools.
 
-I'm passionate about organization, productivity, technology, and continuous learning. I'm continuously developing my digital skills to provide reliable and efficient support to clients.
+I value accuracy, organization, clear communication, and continuous learning.
 
----
+## Skills & Tools
+- Data entry and spreadsheet organization
+- Administrative support and document formatting
+- Microsoft Excel, Word, Google Sheets, and Google Docs
+- Shopify store administration (demo practice)
+- CRM and project-management tools (learning and practice)
+- AI tools for productivity and workflow support
 
-### 🛠️ Skills & Tools
+## Portfolio Projects
+1. [Data Entry Sample](./01-data-entry/) — fictional customer records organized in a spreadsheet.
+2. [Administrative Support Sample](./02-administrative-support/) — sample task tracker and meeting notes.
+3. [Shopify Demo Sample](./03-shopify-demo/) — fictional product catalog prepared for an e-commerce demo.
 
-- Data Entry & Data Management
-- Administrative Support
-- Microsoft Word & Excel
-- Google Docs & Google Sheets
-- Shopify E-commerce Management
-- HubSpot CRM
-- monday.com Project Management
-- AI Tools & Chatbot Automation
+## Contact
+- GitHub: https://github.com/yeen-art
+- Location: Davao City, Philippines
 
-### 📂 Portfolio Projects
-
-- 📊 Data Entry & Spreadsheet Management
-- 📁 Administrative Support Samples
-- 🛒 Shopify E-commerce Management
-- 📇 CRM Data Organization
-- 📅 Project Management Workflows
-- 🤖 AI Chatbot Demonstrations
-
-### 🎯 Career Objective
-
-To grow as a Virtual Assistant, continuously improve my technical and administrative skills, and provide accurate, organized, and dependable support to clients.
-
-### 📫 Connect With Me
-
-- **GitHub:** [@yeen-art](https://github.com/yeen-art)
-- **Location:** Davao City, Philippines
-
----
-
-⭐ Thank you for visiting my portfolio!
-
-<!--
-**yeen-art/yeen-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Note: Portfolio datasets and business examples in this repository are fictional and created for demonstration purposes.*
